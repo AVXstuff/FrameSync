@@ -1,0 +1,16 @@
+{
+    "boost_priority": true,
+    "kill_background": false,
+    "spike_threshold": 40,
+    "aggressiveness": "medium",
+    "bloat_processes": [
+        "chrome.exe",
+        "discord.exe",
+        "steamwebhelper.exe"
+    ],
+    "priority_processes": [
+        "cs2.exe",
+        "valorant.exe",
+        "fortnite.exe"
+    ]
+}
